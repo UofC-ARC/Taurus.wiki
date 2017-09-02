@@ -14,7 +14,11 @@ Navigating in Screen
 * Screen = creats new screen
 * Ctrl + A, ? = help
 * Ctrl + A, N/P = navigating within a screen
+
 * Closing terminal does not kill screen, if we want to kill all,, detach then run kill command
 * screen -list
 * screen -dr
 * killall screen
+
+### Source catkin workspace - This is done often enough to make special note of
+source ~/catkin_ws/devel/setup.bash
