@@ -8,3 +8,4 @@ assumes:
 
 ### Deleting Taurus into Gazebo
 rosservice call gazebo/delete_model '{model_name: taurusbot}'
+
