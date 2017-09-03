@@ -1,3 +1,5 @@
+
+***
 For more info: http://gazebosim.org/tutorials?tut=ros_comm
 
 ### Spawning Taurus into Gazebo
@@ -10,3 +12,5 @@ assumes:
 ### Deleting Taurus into Gazebo
 `rosservice call gazebo/delete_model '{model_name: taurusbot}'`
 
+
+***
