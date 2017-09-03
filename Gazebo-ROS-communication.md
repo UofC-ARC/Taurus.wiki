@@ -8,6 +8,20 @@ assumes:
 
 `rosrun gazebo_ros spawn_model -file taurusbot.urdf -urdf -y 1 -model taurusbot -robot_namespace taurusbot`
 
-### Deleting Taurus into Gazebo
+### Deleting Taurus in Gazebo
 `rosservice call gazebo/delete_model '{model_name: taurusbot}'`
+
+
+### Using Rosbag
+Get list of current topics (can only record published topics)
+
+`rostopic list -v`
+
+Create a bag file in the current directory to record the cmd_vel topic:
+
+`rosbag record cmd_vel`
+
+Replay the recorded bag file
+
+`rosbag play <bag file name>`
 
