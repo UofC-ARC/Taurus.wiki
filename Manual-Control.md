@@ -14,7 +14,7 @@ Source catkin workspace
 
 Adjust permissions
 *  rosparam set joy_node/dev "/dev/input/js0" (If connecting the motor)
-*  sudo chmod a+rw /dev/input/js0     _(joysticy)_
+*  sudo chmod a+rw /dev/input/js0     _(joysticK)_
 *  rosrun joy joy_node                _(joystick)_
 *  rosrun teleop_twist_keyboard teleop_twist_keyboard.py _(keyboard)_
 
