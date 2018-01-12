@@ -18,6 +18,13 @@ Adjust permissions
 *  rosrun joy joy_node                _(joystick)_
 *  rosrun teleop_twist_keyboard teleop_twist_keyboard.py _(keyboard)_
 
+JoyStick Control
+
+Hold Down 1 and use Left Joystick for movement. May need to press Mode first.
+
+Further Details for the JoyStick Node:
+http://wiki.ros.org/joy/Tutorials/ConfiguringALinuxJoystick
+
 
 
 
