@@ -22,6 +22,7 @@ Adjust permissions
 
 
 IGNORE PART BELOW:
+
 Part below is now done in a launch file
 *  rosrun ax2550 ax2550_node (If connecting the motor)
 *  roslaunch taurusbot taurusbot.launch
