@@ -28,8 +28,11 @@ Example of how to pass in parameters for teleop_twist_joy:
 `rosrun teleop_twist_joy teleop_node _axis_linear:=2.0`
 
 Further Details on teleop_twist_joy:
+
 http://wiki.ros.org/teleop_twist_joy
+
 Further Details for the JoyStick Node:
+
 http://wiki.ros.org/joy/Tutorials/ConfiguringALinuxJoystick
 
 
