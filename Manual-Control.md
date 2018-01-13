@@ -16,11 +16,17 @@ Adjust permissions
 *  rosparam set joy_node/dev "/dev/input/js0" (If connecting the motor)
 *  sudo chmod a+rw /dev/input/js0     _(joysticK)_
 *  rosrun joy joy_node                _(joystick)_
+*  rosrun teleop_twist_joy teleop_node _(joystick)_
 *  rosrun teleop_twist_keyboard teleop_twist_keyboard.py _(keyboard)_
 
 JoyStick Control
 
 Hold Down 1 and use Left Joystick for movement. May need to press Mode first.
+
+Example of how to adjust pass in parameters for teleop_twist_joy:
+
+`rosrun teleop_twist_joy teleop_node _axis_linear:=2.0`
+
 
 Further Details for the JoyStick Node:
 http://wiki.ros.org/joy/Tutorials/ConfiguringALinuxJoystick
