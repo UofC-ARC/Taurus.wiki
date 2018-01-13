@@ -23,11 +23,12 @@ JoyStick Control
 
 Hold Down 1 and use Left Joystick for movement. May need to press Mode first.
 
-Example of how to adjust pass in parameters for teleop_twist_joy:
+Example of how to pass in parameters for teleop_twist_joy:
 
 `rosrun teleop_twist_joy teleop_node _axis_linear:=2.0`
 
-
+Further Details on teleop_twist_joy:
+http://wiki.ros.org/teleop_twist_joy
 Further Details for the JoyStick Node:
 http://wiki.ros.org/joy/Tutorials/ConfiguringALinuxJoystick
 
